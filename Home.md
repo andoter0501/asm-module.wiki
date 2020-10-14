@@ -1,1 +1,2 @@
-Welcome to the asm-module wiki!
+1. 基础入门介绍文章：[AOP 利器 ASM 基础入门](https://github.com/dengshiwei/asm-module/blob/master/doc/blog/AOP%20%E5%88%A9%E5%99%A8%20ASM%20%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8.md)
+1. ASM 开发指南中文译文：[ASM 6 开发者指南](https://github.com/dengshiwei/asm-module/blob/master/doc/ASM6%20%E5%BC%80%E5%8F%91%E8%80%85%E6%8C%87%E5%8D%97/ASM%206%20%E5%BC%80%E5%8F%91%E8%80%85%E6%8C%87%E5%8D%97.md)
